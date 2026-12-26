@@ -1,0 +1,1 @@
+# TODO: list actual project dependencies (e.g., pyserial, matplotlib, tkinter)
